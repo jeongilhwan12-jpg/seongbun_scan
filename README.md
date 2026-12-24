@@ -2,9 +2,9 @@
 
 성분스캔(@seongbun_scan) 영상에서 소개한 제품 링크를 최신순으로 모아 둔 정적 페이지입니다.
 
-- 공개 주소: <https://jeongilhwan12-jpg.github.io/seongbun_scan/>
+- 공개 주소: <https://seongbun-scan.vercel.app/>
 - 구성: `index.html` 한 파일 (빌드 과정 없음 · 외부 트래킹·광고 0 · Pretendard CDN만 사용)
-- 배포: GitHub Pages **Deploy from a branch — `main` / `/(root)`** 설정으로 자동 배포됩니다. `main`에 push하면 1~2분 안에 다시 빌드됩니다. (`.github/workflows` 파일은 없습니다 — Pages 설정만으로 동작)
+- 배포: Vercel 프로젝트 `seongbun-scan`이 GitHub `jeongilhwan12-jpg/seongbun_scan` 저장소의 `main` 브랜치와 연결되어 있어 `main`에 push하면 자동으로 다시 배포됩니다. (빌드 과정 없음 — `index.html` 정적 파일 그대로 서빙)
 - 스타일: 성분스캔 대시보드 `V7.5 에디토리얼 60-30-10` (Warm Ivory · Deep Teal · Coral Orange) · 다크모드 지원
 
 ## 편 추가·수정 방법 (index.html 직접 수정)
