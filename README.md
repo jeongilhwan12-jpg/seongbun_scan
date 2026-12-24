@@ -4,7 +4,7 @@
 
 - 공개 주소: <https://jeongilhwan12-jpg.github.io/seongbun_scan/>
 - 구성: `index.html` 한 파일 (빌드 과정 없음 · 외부 트래킹·광고 0 · Pretendard CDN만 사용)
-- 배포: `main`에 push하면 `.github/workflows/pages.yml`(GitHub Actions)이 GitHub Pages로 자동 배포합니다.
+- 배포: GitHub Pages **Deploy from a branch — `main` / `/(root)`** 설정으로 자동 배포됩니다. `main`에 push하면 1~2분 안에 다시 빌드됩니다. (`.github/workflows` 파일은 없습니다 — Pages 설정만으로 동작)
 - 스타일: 성분스캔 대시보드 `V7.5 에디토리얼 60-30-10` (Warm Ivory · Deep Teal · Coral Orange) · 다크모드 지원
 
 ## 편 추가·수정 방법 (index.html 직접 수정)
