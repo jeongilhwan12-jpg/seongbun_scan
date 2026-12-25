@@ -155,6 +155,14 @@ a.card:active{ transform:scale(.985); }
   font-size:11px; font-weight:800; line-height:1; padding:3px 7px; border-radius:999px;
   background:var(--accent); color:#FFFFFF; letter-spacing:.02em;
 }
+.nav-tag{
+  font-size:11px; font-weight:800; line-height:1; padding:3px 7px; border-radius:999px;
+  background:#03C75A; color:#062E17; letter-spacing:.02em;
+}
+.nav-meta{
+  font-size:11.5px; font-weight:750; line-height:1; padding:3px 8px; border-radius:999px;
+  background:var(--key-soft); color:var(--key);
+}
 .name{ grid-column:1; margin-top:4px; font-size:16.5px; font-weight:750; line-height:1.35; letter-spacing:-.015em; }
 .point{ grid-column:1; margin-top:3px; font-size:13px; font-weight:500; line-height:1.45; color:var(--quiet); }
 .arrow{
@@ -223,6 +231,7 @@ footer{ margin-top:34px; padding-top:18px; border-top:1.5px solid var(--line); t
     </div>
     <nav class="chips" aria-label="편 바로가기">
       <button class="chip is-on" type="button" data-chip="all">전체</button>
+      <button class="chip" type="button" data-chip="ep-30">샴푸</button>
       <button class="chip" type="button" data-chip="ep-29">세탁세제</button>
       <button class="chip" type="button" data-chip="ep-28">핸드워시</button>
       <button class="chip" type="button" data-chip="ep-27">주방세제</button>
@@ -253,11 +262,39 @@ footer{ margin-top:34px; padding-top:18px; border-top:1.5px solid var(--line); t
   </div>
 
   <div id="list">
+    <section class="ep" id="ep-30" data-name="샴푸" data-search="샴푸 30편 쿤달 허니 앤 마카다미아 네이처 샴푸 베이비파우더향 500ml 설페이트 X · 실리콘 X · 합성향료 O · 100ml당 1,700원(1.32배) · +413원 헤드앤숄더 토탈 솔루션 가려운 두피 케어 샴푸 850ml 설페이트 O · 실리콘 O · 합성향료 O · 100ml당 1,287원(영상 520ml 기준) · 링크 상품 850ml 청미정 흑곡 샴푸 (지성) 500ml + 미니거울 증정 설페이트 X · 실리콘 X · 합성향료 표기 없음(천연 오일 5종 함유) · 100ml당 5,540원(4.30배) · 네이버 시손느파세">
+      <div class="ep-head">
+        <span class="ep-no">30편</span>
+        <h2>샴푸</h2>
+        <span class="badge badge-new">최신</span>
+        <span class="rule" aria-hidden="true"></span>
+      </div>
+      <div class="cards">
+      <a class="card card-key" href="https://link.coupang.com/a/jMajCgwzro" target="_blank" rel="noopener noreferrer sponsored" data-role="value">
+        <span class="card-top"><span class="role">② 합리적 대안</span><span class="rec">추천</span></span>
+        <span class="name">쿤달 허니 앤 마카다미아 네이처 샴푸 베이비파우더향 500ml</span>
+        <span class="point">설페이트 X · 실리콘 X · 합성향료 O · 100ml당 1,700원(1.32배) · +413원</span>
+        <span class="arrow" aria-label="쿠팡에서 보기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+      </a>
+      <a class="card" href="https://naver.me/5kPRZKBF" target="_blank" rel="noopener noreferrer sponsored" data-role="best">
+        <span class="card-top"><span class="role">① 인기 1번</span><span class="nav-tag">네이버</span><span class="nav-meta">850ml</span></span>
+        <span class="name">헤드앤숄더 토탈 솔루션 가려운 두피 케어 샴푸 850ml</span>
+        <span class="point">설페이트 O · 실리콘 O · 합성향료 O · 100ml당 1,287원(영상 520ml 기준) · 링크 상품 850ml</span>
+        <span class="arrow" aria-label="네이버에서 보기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+      </a>
+      <a class="card" href="https://naver.me/xG0JY8Ql" target="_blank" rel="noopener noreferrer sponsored" data-role="clean">
+        <span class="card-top"><span class="role">③ 합성향료 미표시</span><span class="nav-tag">네이버</span></span>
+        <span class="name">청미정 흑곡 샴푸 (지성) 500ml + 미니거울 증정</span>
+        <span class="point">설페이트 X · 실리콘 X · 합성향료 표기 없음(천연 오일 5종 함유) · 100ml당 5,540원(4.30배) · 네이버 시손느파세</span>
+        <span class="arrow" aria-label="네이버에서 보기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+      </a>
+      </div>
+    </section>
     <section class="ep" id="ep-29" data-name="세탁세제" data-search="세탁세제 29편 에코블랑 유아 세탁세제 무향 2.1L×2 향료 X · LAS 미표시 · 보존 보조 O · 100ml당 568원 · ①보다 136원 저렴 피지 모락셀라 냄새제거 세탁세제 코튼향 2.1L×2 향료 O · LAS O · 보존제 O · 100ml당 704원 에코두 세탁세제 센서티브 무향 2.0L×2 향료 X · LAS X · 보존 성분 확인 필요 · 100ml당 860원(1.22배) · +156원">
       <div class="ep-head">
         <span class="ep-no">29편</span>
         <h2>세탁세제</h2>
-        <span class="badge badge-new">최신</span>
+        
         <span class="rule" aria-hidden="true"></span>
       </div>
       <div class="cards">
@@ -985,7 +1022,8 @@ footer{ margin-top:34px; padding-top:18px; border-top:1.5px solid var(--line); t
 
   <footer>
     <p class="disc">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-    <p class="note">기준: 쿠팡 판매가·표시사항 변동 가능 · 광고·유해성 단정 아님</p>
+    <p class="disc">이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 수수료를 제공받을 수 있습니다.</p>
+    <p class="note">기준: 쿠팡·네이버 판매가·표시사항 변동 가능 · 광고·유해성 단정 아님</p>
     <p class="note">가격·성분 표시는 각 영상 공개 시점 기준이며, 지금과 다를 수 있습니다.</p>
     <p class="copy">© 성분스캔 (@seongbun_scan)</p>
   </footer>
