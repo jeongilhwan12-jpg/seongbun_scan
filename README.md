@@ -3,7 +3,9 @@
 성분스캔(@seongbun_scan) 영상에서 소개한 제품 링크를 최신순으로 모아 둔 정적 페이지입니다.
 
 - 공개 주소: <https://seongbun-scan.vercel.app/>
-- 구성: `index.html` 한 파일 (빌드 과정 없음 · 외부 트래킹·광고 0 · Pretendard CDN만 사용)
+- **채널별 경로(2026-12-25 추가)**: 같은 템플릿으로 채널 subId가 붙도록 나눈 6개 페이지 — `index.html`(루트·`youtubescan` 폴백) · `yt/index.html`(youtubescan) · `ig/index.html`(instagram) · `tt/index.html`(tiktokscan) · `fb/index.html`(facebook) · `th/index.html`(threadsscan)
+  - 생성기: `scratch/seongbun-links-build/generate.py` + `episodes_data.py` + `channel_codes.py` (채널별 단축 링크 코드) · 검증 `verify.py`, `verify_channels.py`
+  - 각 채널 HTML에는 그 채널 subId 링크만 들어갑니다(다른 채널·공백 subId 0건).
 - 배포: Vercel 프로젝트 `seongbun-scan`이 GitHub `jeongilhwan12-jpg/seongbun_scan` 저장소의 `main` 브랜치와 연결되어 있어 `main`에 push하면 자동으로 다시 배포됩니다. (빌드 과정 없음 — `index.html` 정적 파일 그대로 서빙)
 - 스타일: 성분스캔 대시보드 `V7.5 에디토리얼 60-30-10` (Warm Ivory · Deep Teal · Coral Orange) · 다크모드 지원
 
